@@ -1,6 +1,6 @@
 ### The Core Settings panel
 
-![Core setup](http://ddbgamelog.datapoint.hu/images/tutorial/core_config_empty.png?1)
+![Core setup](http://ddbgamelog.datapoint.hu/images/tutorial/core_config_empty_advanced.png)
 
 ---
 
