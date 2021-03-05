@@ -1,1 +1,3 @@
-Welcome to the ddb-game-log wiki!
+# DDB Gamelog Wiki
+
+## Contents
