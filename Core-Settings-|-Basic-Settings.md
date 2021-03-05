@@ -12,7 +12,7 @@ You have to enter D&D Beyond Cobalt Cookie value into this field. The module wil
 
 **[ ! ]** It is very important to mention that **DO NOT SHARE this data with anyone**, because you will give him/her access to your purchased content on D&D Beyond.
 
-> #### How to get your D&D Beyond Cobalt Cookie?
+#### How to get your D&D Beyond Cobalt Cookie?
 > - **Method #1: With DDB Data Grabber**
 >    - This field will be filled automatically if you are using the <a href="https://github.com/IamWarHead/ddb-data-grabber" target="_blank">DDB Data Grabber Chrome Extension</a>. You have to paste the generated JSON string from your clipboard into its dedicated input field (see the image above (Enter DDB Data Grabber string here...)).
 > - **Method #2: Getting it manually**
