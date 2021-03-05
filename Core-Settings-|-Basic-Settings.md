@@ -50,7 +50,7 @@ You have to enter your D&D Beyond Campaign ID or its URL into this field. We nee
 
 **This functionality below is working only if you install the <a href="https://github.com/IamWarHead/ddb-data-grabber" target="_blank">DDB Data Grabber Chrome Extension</a>.** 
 
-&nbsp;
+---
 
 ### What is the `DDB Data Grabber` input field?
 
