@@ -7,7 +7,7 @@
   - [Advanced settings](https://github.com/IamWarHead/ddb-game-log/wiki/Core-Settings-%7C-Advanced-Settings)
   - [Download DDB Data Grabber Chrome Extension](https://github.com/IamWarHead/ddb-data-grabber/releases)
 - ### How to connect D&D Beyond PlayerID's with Foundry VTT Player Characters?
-  - [This is covered in the Advanced Settings of the module](https://github.com/IamWarHead/ddb-game-log/wiki/Core-Settings-%7C-Advanced-Settings)
+  - [This is covered in the Advanced Settings of the module](https://github.com/IamWarHead/ddb-game-log/wiki/Core-Settings-%7C-Advanced-Settings#advanced-settings)
 - ### Module features
   - [Pending rolls](https://github.com/IamWarHead/ddb-game-log/wiki/Module-Features-%7C-Pending-rolls)
   - [Custom themes](https://github.com/IamWarHead/ddb-game-log/wiki/Module-Features-%7C-Custom-themes)
