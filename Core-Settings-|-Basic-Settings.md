@@ -43,10 +43,31 @@ You have to enter your D&D Beyond Campaign ID or its URL into this field. We nee
 
 &nbsp;
 
+---
+
+
+**[ ! ] Attention:**
+
+**This functionality below is working only if you install the <a href="https://github.com/IamWarHead/ddb-data-grabber" target="_blank">DDB Data Grabber Chrome Extension</a>.** 
+
+&nbsp;
+
 ### What is the `DDB Data Grabber` input field?
 
 If you have downloaded and you are using the DDB Data Grabber Chrome Extension you have to paste the generated JSON string from your clipboard into this dedicated input field. If you succeed, the value of the Cobalt Cookie and User ID input fields will be automatically filled.
 
-**[ ! ]** This functionality is working only if you install the <a href="https://github.com/IamWarHead/ddb-data-grabber" target="_blank">DDB Data Grabber Chrome Extension</a>. 
+### How to grab data with `DDB Data Grabber`?
 
-&nbsp;
+1. You have to go to www.dndbeyond.com
+2. Click on the icon of the extension next to your browser's url bar
+3. Paste the generated JSON string into the dedicated input field in Foundry VTT
+
+### Demo: Grabbing the data
+
+![DDB Data Grabber](https://github.com/IamWarHead/ddb-data-grabber/blob/master/docs/grabdata.gif)
+
+&nbsp; 
+
+### Demo: Pasting the generated JSON string into the dedicated field
+
+![DDB Data Grabber Paste](https://github.com/IamWarHead/ddb-data-grabber/raw/master/docs/pasteData_gamelog.gif)
