@@ -4,7 +4,7 @@
 
 ---
 
-### Setting up basic settings step by step
+### Basic settings step by step
 
 #### 1. Setting up Cobalt Cookie
 
