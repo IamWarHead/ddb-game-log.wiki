@@ -2,7 +2,11 @@
 
 Custom themes are special styles applied to DDB Gamelog messages.
 
-💚 This feature is available with the **[Gamelog Basic](https://www.patreon.com/iamwarhead?fan_landing=true)** Patreon membership and above.
+---
+
+🦸‍♂️ This feature is available with the **[Gamelog Basic](https://www.patreon.com/iamwarhead?fan_landing=true)** Patreon membership and above.
+
+---
 
 ### How many styles can I choose from?
 
