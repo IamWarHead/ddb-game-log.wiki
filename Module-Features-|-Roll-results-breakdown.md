@@ -10,6 +10,6 @@ D&D Beyond only provides the calculated final result and the dice notations, so 
 
 ---
 
-You can open the result by clicking on the formula.
+You can open the results by clicking on the formula.
 
 ![Roll Result Breakdown](https://ddbgamelog.datapoint.hu/images/tutorial/demo_roll_result_breakdown.gif?1)
