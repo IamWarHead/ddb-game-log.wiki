@@ -6,7 +6,7 @@ You can select 3 themes to style your D&D Beyond rolls in the ChatLog:
 - Dark
 - Light
 - Default (Foundry's default message style)
-- More styles coming soon...
+- More styles are coming soon...
 
 ![](https://ddbgamelog.datapoint.hu/images/tutorial/demo_custom_theme_mixed.png)
 
