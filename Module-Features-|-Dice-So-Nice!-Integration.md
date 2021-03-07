@@ -10,7 +10,7 @@
 
 DDB Gamelog will display and visualize your D&D Beyond rolls with [Riccisi's Dice So Nice!](https://gitlab.com/riccisi/foundryvtt-dice-so-nice) module. 
 
-⚠️ Important to mention that having this module installed and activated is a prerequisite to make the integration work.
+⚠️ Important to mention that having this module installed and activated is a prerequisite to get the integration work.
 
 ### What is Dice So Nice Integration Timing?
 
