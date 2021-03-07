@@ -16,6 +16,7 @@
   - [Dice So Nice! Integration](https://github.com/IamWarHead/ddb-game-log/wiki/Module-Features-%7C-Dice-So-Nice!-Integration)
 - ### Supporting the development
   - [How can I support the development with Patreon?](https://github.com/IamWarHead/ddb-game-log/wiki/Memberships-%7C-Patreon)
+  - [How can I activate my Patreon membership in Foundry VTT](https://github.com/IamWarHead/ddb-game-log/wiki/Memberships-%7C-Patreon-Membership-activation-in-Foundry-VTT)
   - [How can I support the development as a Beta Tester?](https://github.com/IamWarHead/ddb-game-log/wiki/Memberships-%7C-Beta-Tester)
 - ### Bug reports / Feature suggestions
   - [How can I report a bug or suggest a feature?](https://github.com/IamWarHead/ddb-game-log/wiki/Bug-reports,-Feature-suggestions)
