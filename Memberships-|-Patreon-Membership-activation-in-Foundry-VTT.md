@@ -53,13 +53,22 @@ settings panel`**.
 
 > #### Successful authorization with Patreon
 >
->
+![Successful Authorization with Patreon](https://ddbgamelog.datapoint.hu/images/tutorial/patreon_auth.gif)
+
 ---
 
 
 ### What is the expiry of my Patreon membership?
+> You can use your patreon membership rewards as long as you are a supporter. If you would like to cancel your membership you can do it on the Patreon Website.
+
+### I am organising multiple D&D sessions, do I have to buy multiple licenses? 
+> **NO**. If you have subscribed you will be able to use the module's extra features in as many games as you want. It does not require multiple subscriptions.
+
+### I am using Foundry on multiple devices. Can I transfer my Patreon subscriber membership to another device?
+> You do not need to, just go through the Patreon Authorization process and you will get your rewards on as many devices as you have. 
 
 ### How can I check my Patreon membership in DDB Gamelog module?
+
 
 ### How can I deactivate my Patreon authorization in DDB Gamelog module?
 
