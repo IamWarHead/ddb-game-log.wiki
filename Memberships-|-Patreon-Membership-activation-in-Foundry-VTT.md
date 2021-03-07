@@ -57,20 +57,55 @@ settings panel`**.
 
 ---
 
+&nbsp;
 
 ### What is the expiry of my Patreon membership?
 > You can use your patreon membership rewards as long as you are a supporter. If you would like to cancel your membership you can do it on the Patreon Website.
 
+---
+
+&nbsp;
+
 ### I am organising multiple D&D sessions, do I have to buy multiple licenses? 
 > **NO**. If you have subscribed you will be able to use the module's extra features in as many games as you want. It does not require multiple subscriptions.
+
+---
+
+&nbsp;
 
 ### I am using Foundry on multiple devices. Can I transfer my Patreon subscriber membership to another device?
 > You do not need to, just go through the Patreon Authorization process and you will get your rewards on as many devices as you have. 
 
-### How can I check my Patreon membership in DDB Gamelog module?
+---
 
+&nbsp;
+
+### How can I check my Patreon membership in DDB Gamelog module?
+>
+> Open the **`Membership settings`** panel and you will be able to check your membership status on the top of the panel. 
+>
+> **`Current license`** field displays your current Patreon Supporter membership level.
+>
+> **`Your token`** field displays your DDB Gamelog authorization token.
+>
+> ❗ **DO NOT SHARE** your authorization token or UUID with anyone.
+>
+![Successful Authorization with Patreon](https://ddbgamelog.datapoint.hu/images/tutorial/membership_verification_client_side.png)
+
+---
+
+&nbsp;
 
 ### How can I deactivate my Patreon authorization in DDB Gamelog module?
+> If you click on the **`Deauthorize`** button in the **`Membership settings`** panel and it will remove any data stored about your Patreon Authorization from your device.Doing this will remove membership rewards immediately (client side).
+>
+> ❗ Deauthorizing in DDB Gamelog doesn't mean you will cancel your Patreon subscription so they will continue to charge your account balance. 
+> 
+> **To cancel your membership you have to go to your account profile on Patreon and cancel your subscription manually.** 
+
+---
+
+&nbsp;
 
 ### How can I update my membership to a higher tier?
 
