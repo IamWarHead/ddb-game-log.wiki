@@ -108,9 +108,18 @@ settings panel`**.
 &nbsp;
 
 ### How can I update my membership to a higher tier?
+> You can do it on Patreon. If you upgrade or downgrade your membership it will be visible in DDB Gamelog after a reload.
+
+---
 
 ### Is it secure to authorize with Patreon from DDB Gamelog module?
+> **YES**. It is completely secure. Patreon handles all of your data and they keep their as secure as they can.
 
+---
+
+### Premium support
+
+🗨️ If you have a question regarding authorization, or it seems you are not getting the rewards you were paying for please **[come to the discord server](https://discord.gg/HSTtrphyFg) and ask me about your issue in person.
 
 
 
