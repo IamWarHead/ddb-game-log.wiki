@@ -22,7 +22,7 @@ You have to enter D&D Beyond Cobalt Cookie value into this field. The module wil
 
 #### 2. Setting up your User ID
 
-You have to enter your D&D Beyond User Id into this input. We need this to be able to pull roll events from D&D Beyond.
+You have to enter your D&D Beyond User Id (You must be the game master of the campaign) into this input. We need this to be able to pull roll events from D&D Beyond.
 
 #### How to get your D&D Beyond User ID?
 
